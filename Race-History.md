@@ -1,6 +1,7 @@
 #2017-2018
 
 First official race in the valley, after building the car.
+
 [2017-2018 Photo Album](https://photos.app.goo.gl/iHey6Yter6g1pWR83)
 
 #2018-2019
